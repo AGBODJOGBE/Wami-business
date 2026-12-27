@@ -1,0 +1,15 @@
+# pubspec.lock est versionné : il fige les versions publiées sur les stores.
+# Socle local pour le développement (voir README) : jamais committé.
+pubspec_overrides.yaml
+
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+coverage/

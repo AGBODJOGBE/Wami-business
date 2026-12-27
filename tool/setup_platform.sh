@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
 # Génère les dossiers android/ et ios/ de WAMI Business puis y déclare SES permissions
-# (règle 4 : jamais dans le socle, jamais dans WAMI Pro).
+# (jamais dans le socle Wami-core, jamais dans WAMI Pro).
 #
 # Business n'a besoin que de la caméra (scan des pass à l'entrée) et des photos
 # (publications) : aucune localisation, aucune notification en arrière-plan ici.
 #
-# Usage : ./tool/setup_business_platform.sh        (depuis la racine, Flutter ≥ 3.32 requis)
+# Usage : ./tool/setup_platform.sh        (depuis la racine du dépôt, Flutter ≥ 3.32 requis)
 # Idempotent : relançable sans doubler les lignes.
 set -euo pipefail
 
-APP="apps/wami_business"
+APP="."
 cd "$(dirname "$0")/.."
 
 command -v flutter >/dev/null || { echo "Flutter est introuvable dans le PATH." >&2; exit 1; }
